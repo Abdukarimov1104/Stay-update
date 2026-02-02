@@ -1,0 +1,135 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #36384d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.signup-card {
+    background-color: #ffffff;
+    width: 928px;
+    height: 641px;
+    border-radius: 36px;
+    display: flex;
+    padding: 24px;
+    gap: 20px;
+}
+
+
+.content-side {
+    flex: 1.2;
+    padding: 40px 20px 40px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 56px;
+    color: #242742;
+    margin-bottom: 24px;
+}
+
+p {
+    color: #242742;
+    margin-bottom: 24px;
+    font-size: 16px;
+}
+
+
+.list {
+    list-style: none;
+    margin-bottom: 40px;
+}
+
+.list li {
+    margin-bottom: 12px;
+    padding-left: 35px;
+    position: relative;
+    color: #242742;
+}
+
+.list li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    width: 21px;
+    height: 21px;
+    background-color: #ff6257;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+label {
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #242742;
+}
+
+input {
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #242742;
+}
+
+button {
+    width: 100%;
+    background-color: #242742;
+    color: white;
+    padding: 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(225deg, #ff6a3a 0%, #ff527b 100%);
+    box-shadow: 0 16px 32px rgba(255, 98, 87, 0.4);
+}
+
+
+.image-side {
+    flex: 1;
+}
+
+.illustration-placeholder {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 20px;
+   
+}
